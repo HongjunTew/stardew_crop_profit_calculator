@@ -6,7 +6,10 @@ on:
     branches:
       - main
     tags:
-      - "v*"
+      - "1.0"
+      - "1.0.*"
+      - "v1.0"
+      - "v1.0.*"
   workflow_dispatch:
 
 permissions:
@@ -35,13 +38,21 @@ jobs:
 
       - name: Compile with Nuitka
         run: |
-          nuitka --standalone --enable-plugin=wx --windows-console-mode=disable --output-dir=build stardew_crop_profit_calculator.py
+          nuitka --standalone --windows-console-mode=disable --output-dir=build stardew_crop_profit_calculator.py
 
       - name: Copy crop database
+        shell: pwsh
         run: |
-          Copy-Item crops.json build/stardew_crop_profit_calculator.dist/crops.json
+          $dist = "build/stardew_crop_profit_calculator.dist"
+
+          if (-not (Test-Path $dist)) {
+              throw "Nuitka distribution directory was not created."
+          }
+
+          Copy-Item crops.json "$dist/crops.json"
 
       - name: Package Windows distribution
+        shell: pwsh
         run: |
           Compress-Archive -Path "build/stardew_crop_profit_calculator.dist/*" -DestinationPath "build/Stardew-Crop-Profit-Calculator-Windows.zip" -Force
 
