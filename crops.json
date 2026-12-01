@@ -1,0 +1,484 @@
+{
+  "format_version": 1,
+  "game_version": "1.6",
+  "crops": [
+    {
+      "name": "Ancient Fruit",
+      "seasons": ["Spring", "Summer", "Fall"],
+      "location_seasons": {"Greenhouse": ["Spring", "Summer", "Fall", "Winter"], "Ginger Island": ["Spring", "Summer", "Fall", "Winter"]},
+      "growth_days": 28, "seed_price": 550, "sell_price": 550, "regrowth_days": 7, "items_per_harvest": 1,
+      "category": "fruit", "source": "Seed Maker; Artifact donation reward; Traveling Cart",
+      "notes": "Ancient Seeds are not sold by Pierre or JojaMart. The 550g value is an opportunity-cost estimate."
+    },
+    {
+      "name": "Broccoli",
+      "seasons": ["Fall"], "growth_days": 8, "seed_price": 40, "sell_price": 40, "regrowth_days": 4, "items_per_harvest": 1,
+      "source": "Seed Spots, Raccoon Wife, Seed Maker, fishing treasure, mystery boxes, monsters and mine containers",
+      "notes": "Broccoli Seeds are not sold for gold. The 40g seed sell value is used as an opportunity-cost estimate."
+    },
+    {
+      "name": "Carrot",
+      "seasons": ["Spring"], "growth_days": 3, "seed_price": 20, "sell_price": 35, "regrowth_days": null, "items_per_harvest": 1,
+      "source": "Seed Spots, Raccoon Wife, Seed Maker, fishing treasure and other 1.6 sources",
+      "notes": "Carrot Seeds are not sold by Pierre or JojaMart."
+    },
+    {
+      "name": "Summer Squash",
+      "seasons": ["Summer"], "growth_days": 6, "seed_price": 20, "sell_price": 45, "regrowth_days": 3, "items_per_harvest": 1,
+      "source": "Seed Spots, Raccoon Wife, Seed Maker, fishing treasure and other 1.6 sources",
+      "notes": "Summer Squash Seeds are not sold by Pierre or JojaMart."
+    },
+    {
+      "name": "Blue Jazz",
+      "seasons": ["Spring"],
+      "growth_days": 7,
+      "seed_price": 30,
+      "sell_price": 50,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (30g); JojaMart (37g)",
+      "notes": ""
+    },
+    {
+      "name": "Cauliflower",
+      "seasons": ["Spring"],
+      "growth_days": 12,
+      "seed_price": 80,
+      "sell_price": 175,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (80g); JojaMart (100g)",
+      "notes": "Can become a giant crop; giant-crop bonuses are not included."
+    },
+    {
+      "name": "Coffee Bean",
+      "seasons": ["Spring", "Summer"],
+      "growth_days": 10,
+      "seed_price": 2500,
+      "sell_price": 15,
+      "regrowth_days": 2,
+      "items_per_harvest": 4,
+      "source": "Traveling Cart (2,500g); Dust Sprites (1% drop); harvested Coffee Beans can be replanted",
+      "notes": "The 2,500g Traveling Cart price is used here. Planting a harvested bean (worth 15g) is much cheaper, so early-game coffee profit is understated by this seed price."
+    },
+    {
+      "name": "Garlic",
+      "seasons": ["Spring"],
+      "growth_days": 4,
+      "seed_price": 40,
+      "sell_price": 60,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (40g, available from Year 2)",
+      "notes": ""
+    },
+    {
+      "name": "Green Bean",
+      "seasons": ["Spring"],
+      "growth_days": 10,
+      "seed_price": 60,
+      "sell_price": 40,
+      "regrowth_days": 3,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (60g); JojaMart (75g)",
+      "notes": "Uses a trellis; the calculator assumes every tile can be reached."
+    },
+    {
+      "name": "Kale",
+      "seasons": ["Spring"],
+      "growth_days": 6,
+      "seed_price": 70,
+      "sell_price": 110,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (70g); JojaMart (87g)",
+      "notes": ""
+    },
+    {
+      "name": "Parsnip",
+      "seasons": ["Spring"],
+      "growth_days": 4,
+      "seed_price": 20,
+      "sell_price": 35,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (20g); JojaMart (25g)",
+      "notes": ""
+    },
+    {
+      "name": "Potato",
+      "seasons": ["Spring"],
+      "growth_days": 6,
+      "seed_price": 50,
+      "sell_price": 80,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (50g); JojaMart (62g)",
+      "notes": "Harvests have about a 25% chance to include an extra potato. The calculator assumes one potato per harvest."
+    },
+    {
+      "name": "Rhubarb",
+      "seasons": ["Spring"],
+      "growth_days": 13,
+      "seed_price": 100,
+      "sell_price": 220,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Oasis (100g)",
+      "notes": "Oasis is only accessible after the bus is repaired."
+    },
+    {
+      "name": "Strawberry",
+      "seasons": ["Spring"],
+      "growth_days": 8,
+      "seed_price": 100,
+      "sell_price": 120,
+      "regrowth_days": 4,
+      "items_per_harvest": 1,
+      "source": "Egg Festival (100g)",
+      "notes": "Seeds are sold only at the Egg Festival on Spring 13."
+    },
+    {
+      "name": "Tulip",
+      "seasons": ["Spring"],
+      "growth_days": 6,
+      "seed_price": 20,
+      "sell_price": 30,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (20g); JojaMart (25g)",
+      "notes": ""
+    },
+    {
+      "name": "Unmilled Rice",
+      "seasons": ["Spring"],
+      "growth_days": 8,
+      "seed_price": 40,
+      "sell_price": 30,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (40g)",
+      "notes": "Takes 6 days when planted next to water; the calculator uses the normal 8-day growth time. Harvests have a 10% chance of extra rice, which is not included."
+    },
+    {
+      "name": "Blueberry",
+      "seasons": ["Summer"],
+      "growth_days": 13,
+      "seed_price": 80,
+      "sell_price": 50,
+      "regrowth_days": 4,
+      "items_per_harvest": 3,
+      "source": "Pierre's General Store (80g)",
+      "notes": "Each harvest yields 3 blueberries; bonus berries are not included."
+    },
+    {
+      "name": "Corn",
+      "seasons": ["Summer", "Fall"],
+      "growth_days": 14,
+      "seed_price": 150,
+      "sell_price": 50,
+      "regrowth_days": 4,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (150g); JojaMart (187g)",
+      "notes": "A multi-season crop; it keeps growing when Summer changes to Fall."
+    },
+    {
+      "name": "Hops",
+      "seasons": ["Summer"],
+      "growth_days": 11,
+      "seed_price": 60,
+      "sell_price": 25,
+      "regrowth_days": 1,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (60g); JojaMart (75g)",
+      "notes": "Uses a trellis; the calculator assumes every tile can be reached."
+    },
+    {
+      "name": "Hot Pepper",
+      "seasons": ["Summer"],
+      "growth_days": 5,
+      "seed_price": 40,
+      "sell_price": 40,
+      "regrowth_days": 3,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (40g); JojaMart (50g)",
+      "notes": ""
+    },
+    {
+      "name": "Melon",
+      "seasons": ["Summer"],
+      "growth_days": 12,
+      "seed_price": 80,
+      "sell_price": 250,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (80g); JojaMart (100g)",
+      "notes": "Can become a giant crop; giant-crop bonuses are not included."
+    },
+    {
+      "name": "Pineapple",
+      "seasons": ["Summer"],
+      "growth_days": 14,
+      "seed_price": 240,
+      "sell_price": 300,
+      "regrowth_days": 7,
+      "items_per_harvest": 1,
+      "source": "Island Trader (1 Magma Cap); Seed Maker; Hot Heads/Tiger Slimes; Golden Coconuts",
+      "notes": "Pineapple Seeds are not sold for gold. The 240g seed sell value is used as an opportunity-cost estimate. On Ginger Island this crop grows in any season; here it is listed for Summer on the farm."
+    },
+    {
+      "name": "Poppy",
+      "seasons": ["Summer"],
+      "growth_days": 7,
+      "seed_price": 100,
+      "sell_price": 140,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (100g); JojaMart (125g)",
+      "notes": ""
+    },
+    {
+      "name": "Radish",
+      "seasons": ["Summer"],
+      "growth_days": 6,
+      "seed_price": 40,
+      "sell_price": 90,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (40g); JojaMart (50g)",
+      "notes": ""
+    },
+    {
+      "name": "Red Cabbage",
+      "seasons": ["Summer"],
+      "growth_days": 9,
+      "seed_price": 100,
+      "sell_price": 260,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (100g, available from Year 2)",
+      "notes": ""
+    },
+    {
+      "name": "Starfruit",
+      "seasons": ["Summer"],
+      "growth_days": 13,
+      "seed_price": 400,
+      "sell_price": 750,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Oasis (400g)",
+      "notes": "Oasis is only accessible after the bus is repaired."
+    },
+    {
+      "name": "Summer Spangle",
+      "seasons": ["Summer"],
+      "growth_days": 8,
+      "seed_price": 50,
+      "sell_price": 90,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (50g); JojaMart (62g)",
+      "notes": ""
+    },
+    {
+      "name": "Sunflower",
+      "seasons": ["Summer", "Fall"],
+      "growth_days": 8,
+      "seed_price": 200,
+      "sell_price": 80,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (200g); JojaMart (125g)",
+      "notes": "Harvesting also yields 0-2 Sunflower Seeds; reclaimed seed value is not included. A multi-season crop."
+    },
+    {
+      "name": "Tomato",
+      "seasons": ["Summer"],
+      "growth_days": 11,
+      "seed_price": 50,
+      "sell_price": 60,
+      "regrowth_days": 4,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (50g); JojaMart (62g)",
+      "notes": ""
+    },
+    {
+      "name": "Wheat",
+      "seasons": ["Summer", "Fall"],
+      "growth_days": 4,
+      "seed_price": 10,
+      "sell_price": 25,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (10g); JojaMart (12g)",
+      "notes": "A multi-season crop; it can bridge the change from Summer to Fall."
+    },
+    {
+      "name": "Amaranth",
+      "seasons": ["Fall"],
+      "growth_days": 7,
+      "seed_price": 70,
+      "sell_price": 150,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (70g); JojaMart (87g)",
+      "notes": ""
+    },
+    {
+      "name": "Artichoke",
+      "seasons": ["Fall"],
+      "growth_days": 8,
+      "seed_price": 30,
+      "sell_price": 160,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (30g, available from Year 2)",
+      "notes": ""
+    },
+    {
+      "name": "Beet",
+      "seasons": ["Fall"],
+      "growth_days": 6,
+      "seed_price": 20,
+      "sell_price": 100,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Oasis (20g)",
+      "notes": "Oasis is only accessible after the bus is repaired."
+    },
+    {
+      "name": "Bok Choy",
+      "seasons": ["Fall"],
+      "growth_days": 4,
+      "seed_price": 50,
+      "sell_price": 80,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (50g); JojaMart (62g)",
+      "notes": ""
+    },
+    {
+      "name": "Cranberries",
+      "seasons": ["Fall"],
+      "growth_days": 7,
+      "seed_price": 240,
+      "sell_price": 75,
+      "regrowth_days": 5,
+      "items_per_harvest": 2,
+      "source": "Pierre's General Store (240g); JojaMart (300g)",
+      "notes": "Each harvest yields 2 cranberries; bonus berries are not included."
+    },
+    {
+      "name": "Eggplant",
+      "seasons": ["Fall"],
+      "growth_days": 5,
+      "seed_price": 20,
+      "sell_price": 60,
+      "regrowth_days": 5,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (20g); JojaMart (25g)",
+      "notes": ""
+    },
+    {
+      "name": "Fairy Rose",
+      "seasons": ["Fall"],
+      "growth_days": 12,
+      "seed_price": 200,
+      "sell_price": 290,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (200g); JojaMart (250g)",
+      "notes": ""
+    },
+    {
+      "name": "Grape",
+      "seasons": ["Fall"],
+      "growth_days": 10,
+      "seed_price": 60,
+      "sell_price": 80,
+      "regrowth_days": 3,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (60g); JojaMart (75g)",
+      "notes": "Uses a trellis; the calculator assumes every tile can be reached."
+    },
+    {
+      "name": "Pumpkin",
+      "seasons": ["Fall"],
+      "growth_days": 13,
+      "seed_price": 100,
+      "sell_price": 320,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (100g); JojaMart (125g)",
+      "notes": "Can become a giant crop; giant-crop bonuses are not included."
+    },
+    {
+      "name": "Sweet Gem Berry",
+      "seasons": ["Fall"],
+      "growth_days": 24,
+      "seed_price": 1000,
+      "sell_price": 3000,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Traveling Cart (Rare Seed, 1,000g)",
+      "notes": "Rare Seeds are not always available. The Traveling Cart price can vary; 1,000g is used here."
+    },
+    {
+      "name": "Yam",
+      "seasons": ["Fall"],
+      "growth_days": 10,
+      "seed_price": 60,
+      "sell_price": 160,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Pierre's General Store (60g); JojaMart (75g)",
+      "notes": ""
+    },
+    {
+      "name": "Powdermelon",
+      "seasons": ["Winter"],
+      "growth_days": 7,
+      "seed_price": 20,
+      "sell_price": 60,
+      "regrowth_days": null,
+      "items_per_harvest": 1,
+      "source": "Raccoon Wife's Shop (2 Pine Cones); Seed Spots; Seed Maker; Golden Fishing Treasure Chests; Mystery Boxes; monster and container drops",
+      "notes": "Powdermelon Seeds are not sold for gold. The 20g seed sell value is used as an opportunity-cost estimate. Can become a giant crop; giant-crop bonuses are not included."
+    },
+    {
+      "name": "Cactus Fruit",
+      "seasons": ["Spring", "Summer", "Fall", "Winter"],
+      "location_seasons": {"Main farm": [], "Greenhouse": ["Spring", "Summer", "Fall", "Winter"], "Ginger Island": ["Spring", "Summer", "Fall", "Winter"]},
+      "growth_days": 12,
+      "seed_price": 150,
+      "sell_price": 75,
+      "regrowth_days": 3,
+      "items_per_harvest": 1,
+      "source": "Oasis (Cactus Seeds, 150g)",
+      "notes": "Only grows in the greenhouse, indoors in Garden Pots, or on the Ginger Island farm. It is listed in every season so it stays selectable, but it cannot be planted outdoors on the main farm."
+    },
+    {
+      "name": "Qi Fruit",
+      "seasons": ["Spring", "Summer", "Fall", "Winter"],
+      "location_seasons": {"Greenhouse": ["Spring", "Summer", "Fall", "Winter"], "Ginger Island": ["Spring", "Summer", "Fall", "Winter"]},
+      "growth_days": 4, "seed_price": 1, "sell_price": 1, "regrowth_days": null, "items_per_harvest": 1,
+      "source": "Qi Beans from Mr. Qi's special challenge",
+      "notes": "Qi Fruit is challenge-only and does not represent ordinary seasonal farming."
+    },
+    {
+      "name": "Taro Root",
+      "seasons": ["Summer"], "growth_days": 10, "seed_price": 20, "sell_price": 100, "regrowth_days": null, "items_per_harvest": 1,
+      "source": "Island Trader; Seed Spots; fishing treasure; volcano dungeon",
+      "notes": "Taro grows in 7 days when planted next to water; this estimate uses the normal 10-day case."
+    },
+    {
+      "name": "Tea Leaves",
+      "seasons": ["Spring", "Summer", "Fall"],
+      "location_seasons": {"Greenhouse": ["Spring", "Summer", "Fall", "Winter"], "Ginger Island": ["Spring", "Summer", "Fall", "Winter"]},
+      "growth_days": 20, "seed_price": 500, "sell_price": 50, "regrowth_days": 1, "items_per_harvest": 1,
+      "category": "fruit", "source": "Tea Sapling grown from Caroline's tea bush event or crafting",
+      "notes": "Tea Leaves harvest during the final week of each season and do not use ordinary crop timing. This entry is informational and should be treated cautiously."
+    }
+  ]
+}

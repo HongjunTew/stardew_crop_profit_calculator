@@ -1,0 +1,39 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Nuitka build files
+*.build/
+*.dist/
+*.onefile-build/
+
+# Logs
+*.log
+error.log
+
+# Test and coverage files
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# IDE and editor settings
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
