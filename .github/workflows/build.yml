@@ -1,0 +1,64 @@
+
+name: Build Windows Application
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Microsoft C++ compiler
+        uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install nuitka wxPython ordered-set zstandard
+
+      - name: Compile with Nuitka
+        run: |
+          nuitka --standalone --enable-plugin=wx --windows-console-mode=disable --output-dir=build stardew_crop_profit_calculator.py
+
+      - name: Copy crop database
+        run: |
+          Copy-Item crops.json build/stardew_crop_profit_calculator.dist/crops.json
+
+      - name: Package Windows distribution
+        run: |
+          Compress-Archive -Path "build/stardew_crop_profit_calculator.dist/*" -DestinationPath "build/Stardew-Crop-Profit-Calculator-Windows.zip" -Force
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Stardew-Crop-Profit-Calculator-Windows
+          path: build/Stardew-Crop-Profit-Calculator-Windows.zip
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: Stardew Valley Crop Profit Calculator ${{ github.ref_name }}
+          generate_release_notes: true
+          files: build/Stardew-Crop-Profit-Calculator-Windows.zip
+          fail_on_unmatched_files: true
