@@ -38,7 +38,7 @@ jobs:
 
       - name: Compile with Nuitka
         run: |
-          nuitka --standalone --windows-console-mode=disable --output-dir=build stardew_crop_profit_calculator.py
+          nuitka --standalone --assume-yes-for-downloads --windows-console-mode=disable --output-dir=build stardew_crop_profit_calculator.py
 
       - name: Copy crop database
         shell: pwsh
